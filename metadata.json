@@ -1,0 +1,5 @@
+{
+  "name": "MelodyBox",
+  "description": "Upload sheet music and hear it played back on a virtual music box using Gemini Vision and Tone.js.",
+  "requestFramePermissions": []
+}
